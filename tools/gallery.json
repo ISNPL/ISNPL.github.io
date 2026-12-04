@@ -1,7 +1,7 @@
 {
   "_comment": "연구실 갤러리(사진). 사진 파일을 img/gallery/ 폴더에 올린 뒤, 아래 items 에 박스(앨범) 단위로 추가하세요(최신이 위로). 박스 한 개에 사진 한 장이면 \"src\", 여러 장이면 \"images\":[...] 를 쓰세요. caption=설명(선택), date=날짜 표시용(선택). 그런 다음 node tools/build.js. 아래 sample-*.svg 는 예시이니 실제 사진으로 교체/삭제하세요.",
   "items": [
-    { "images": ["/img/gallery/testimonial_1.pdf", "/img/gallery/testimonial_2.pdf", "/img/gallery/testimonial_3.pdf", "/img/gallery/testimonial_4.pdf"], "caption": "2026 한국정보기술학회 수상", "date": "2026.11.26 ~ 2026.11.28" },
+    { "images": ["/img/gallery/testimonial_1.png", "/img/gallery/testimonial_2.png", "/img/gallery/testimonial_3.png", "/img/gallery/testimonial_4.png"], "caption": "2026 한국정보기술학회 수상", "date": "금상, 동상" },
     { "images": ["/img/gallery/kiit_1.jpg", "/img/gallery/kiit_2.jpg", "/img/gallery/kiit_3.jpg", "/img/gallery/kiit_4.jpg", "/img/gallery/kiit_5.jpg"], "caption": "2026 한국정보기술학회 추계종합학술대회", "date": "2026.11.26 ~ 2026.11.28" },
     { "images": ["/img/gallery/Lab_Fair_01.jpg", "/img/gallery/Lab_Fair_02.jpg", "/img/gallery/Lab_Fair_03.jpg", "/img/gallery/Lab_Fair_04.jpg"], "caption": "2026 Open Lab Fair", "date": "2026" },
     { "images": ["/img/gallery/sample-1.svg", "/img/gallery/sample-2.svg", "/img/gallery/sample-3.svg"], "caption": "Lab seminar Test", "date": "2026" }
